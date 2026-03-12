@@ -2,7 +2,7 @@
 
 An interactive R Shiny dashboard visualising U.S. crime rates from 1975 to 2015 across 68 major police departments. This application is the individual-assignment counterpart to the group Python Shiny dashboard [DSCI-532\_2026\_38\_crime-dashboard](https://github.com/UBC-MDS/DSCI-532_2026_38_crime-dashboard).
 
-> **Live app:** _[link will be added after Posit Connect Cloud deployment]_
+> **Live app:** https://019ce342-f811-4e99-141a-dd2878a3dac6.share.connect.posit.cloud
 
 ---
 
